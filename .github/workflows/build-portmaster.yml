@@ -56,7 +56,7 @@ jobs:
           docker run --rm --platform linux/arm64 \
             -v "${{ github.workspace }}:/work" \
             -w /work \
-            debian:bullseye-slim \
+            debian:bookworm-slim \
             bash /work/scripts/collect-arm64-libs.sh
 
       - name: Assemble PortMaster package
